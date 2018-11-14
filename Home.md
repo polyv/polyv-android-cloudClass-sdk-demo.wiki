@@ -97,6 +97,13 @@ PolyvVodVideoView.playByMode(polyvBaseVideoParams, PolyvPlayOption.PLAYMODE_VOD)
 ```
 PolyvVodVideoView是点播播放的播放器view ，用户可以通过布局或者是new的方式创建实例
 
+#### 连麦：
+
+```
+PolyvLinkMicWrapper.getInstance().init(context);
+PolyvLinkMicWrapper.getInstance().intialConfig(channelId);
+PolyvLinkMicWrapper.getInstance().joinChannel(channelId);
+```
 ### 
 
 
