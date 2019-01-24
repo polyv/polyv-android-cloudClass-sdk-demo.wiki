@@ -118,7 +118,7 @@ chatManager.addNewMessageListener(new PolyvNewMessageListener2() {
         if (PolyvChatManager.SE_CUSTOMMESSAGE.equals(socketListen)) {
             //自定义信息
         } else {
-            //聊天相关信息
+            //非自定义信息
         }        
     }
 
