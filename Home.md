@@ -104,7 +104,7 @@ PolyvLinkMicWrapper.getInstance().init(context);
 PolyvLinkMicWrapper.getInstance().intialConfig(channelId);
 PolyvLinkMicWrapper.getInstance().joinChannel(channelId);
 ```
-### 聊天室：
+#### 聊天室：
 
 ```
 //创建
