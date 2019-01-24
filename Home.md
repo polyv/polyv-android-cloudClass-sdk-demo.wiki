@@ -107,8 +107,11 @@ PolyvLinkMicWrapper.getInstance().joinChannel(channelId);
 ### 聊天室：
 
 ```
+//创建
 PolyvChatManager chatManager = new PolyvChatManager();
+//添加连接状态监听器
 chatManager.addConnectStatusListener(PolyvConnectStatusListener);
+//添加信息监听器
 chatManager.addNewMessageListener(new PolyvNewMessageListener2() {
     @Override
     public void onNewMessage(String message, String event, String socketListen) {
