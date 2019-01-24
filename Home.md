@@ -104,7 +104,30 @@ PolyvLinkMicWrapper.getInstance().init(context);
 PolyvLinkMicWrapper.getInstance().intialConfig(channelId);
 PolyvLinkMicWrapper.getInstance().joinChannel(channelId);
 ```
-### 
+### 聊天室：
+
+```
+PolyvChatManager chatManager = new PolyvChatManager();
+chatManager.addConnectStatusListener(PolyvConnectStatusListener);
+chatManager.addNewMessageListener(new PolyvNewMessageListener2() {
+    @Override
+    public void onNewMessage(String message, String event, String socketListen) {
+        if (PolyvChatManager.SE_CUSTOMMESSAGE.equals(socketListen)) {
+            //自定义信息
+        } else {
+            //聊天相关信息
+        }        
+    }
+
+    @Override
+    public void onDestroy() {
+    }
+});
+//登录
+chatManager.login(userId, roomId, nickName);
+//退出时需要销毁
+chatManager.destroy();
+```
 
 
 
