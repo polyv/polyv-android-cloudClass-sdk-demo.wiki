@@ -112,7 +112,7 @@ PolyvChatManager chatManager = new PolyvChatManager();
 //添加连接状态监听器
 chatManager.addConnectStatusListener(PolyvConnectStatusListener);
 //添加信息监听器
-chatManager.addNewMessageListener(new `PolyvNewMessageListener2`() {
+chatManager.addNewMessageListener(new <font color="#dd0000">PolyvNewMessageListener2</font>() {
     @Override
     public void onNewMessage(String message, String event, String socketListen) {
         if (PolyvChatManager.SE_CUSTOMMESSAGE.equals(socketListen)) {
