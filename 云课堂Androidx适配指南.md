@@ -72,7 +72,7 @@ dependencies {
 
 ### 3.1 Android 5.x 进入直播间崩溃，其他版本正常
 
-该情况往往是由于Androidx库："androidx.appcompat:appcompat:1.1.0" 的 bug，在部分 5.0 的手机中会提示以下错误，需要将该库降低为 1.0.2 版本。
+该情况往往是由于Androidx库："androidx.appcompat:appcompat:1.1.0" 的 bug，在部分 5.0 的手机中会提示以下错误，需要将该库升级为 1.2.0-alpha02 版本。
 
 ```java
 android.view.InflateException: Binary XML file line #7: Error inflating class android.webkit.WebView
