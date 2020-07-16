@@ -102,3 +102,5 @@ java.lang.IllegalStateException: Fragment already added: PolyvLiveInfoFragment{a
 | polyv_chat_emo_list_layout.xml | androidx.appcompat.widget.RecyclerView  | androidx.recyclerview.widget.RecyclerView             |
 | plv_window_point_reward.xml | androidx.core.view.ViewPager  | androidx.viewpager.widget.ViewPager             |
 
+更多可参考[官方support库与Androidx库对照表](https://developer.android.com/jetpack/androidx/migrate/artifact-mappings)
+
