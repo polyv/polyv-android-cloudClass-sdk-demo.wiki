@@ -43,7 +43,7 @@ dependencies {
 
 	/////------改动-start--------
     //1、排除polyvSDKCloudClass的Glide依赖，其中polyvSDKCloudClass版本按下载的版本
-    api ('com.easefun.polyv:polyvSDKCloudClass:0.12.0'){
+    api ('com.easefun.polyv:polyvSDKCloudClass:请将这里改为您集成的版本'){
         exclude group:'com.github.bumptech.glide',module:'glide'
         exclude group:'com.github.bumptech.glide',module:'gifdecoder'
     }
