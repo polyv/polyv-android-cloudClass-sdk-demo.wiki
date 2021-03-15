@@ -31,33 +31,20 @@ ext {
 这是因为原有的注解在Androidx中不再支持了，且云课堂 SDK 中引用的 Glide 4.7.1 不支持 Androidx的注解，所以我们要修改部分依赖。修改完成后编译运行即可。
 
 ```groovy
-//...commonui/build.gradle
+//...polyvLiveCommonModul/build.gradle
 dependencies {
-    implementation fileTree(include: ['*.jar'], dir: 'libs')
-    implementation 'androidx.appcompat:appcompat:1.0.0'
-    testImplementation 'junit:junit:4.12'
-    androidTestImplementation 'androidx.test:runner:1.1.0'
-    androidTestImplementation 'androidx.test.espresso:espresso-core:3.1.0'
-    api 'com.google.android.material:material:1.0.0'
-
-
+    //...
 	/////------改动-start--------
-    //1、排除polyvSDKCloudClass的Glide依赖，其中polyvSDKCloudClass版本按下载的版本
-    api ('com.easefun.polyv:polyvSDKCloudClass:请将这里改为您集成的版本'){
-        exclude group:'com.github.bumptech.glide',module:'glide'
-        exclude group:'com.github.bumptech.glide',module:'gifdecoder'
-    }
+    //1、注释原来的Glide版本
+    //api ("com.github.bumptech.glide:okhttp3-integration:4.7.1")
+    //annotationProcessor 'com.github.bumptech.glide:compiler:4.7.1'
+
     //2、添加Glide依赖4.10.0
     api 'com.github.bumptech.glide:glide:4.10.0'
     annotationProcessor 'com.github.bumptech.glide:compiler:4.10.0'
-    //3、注释原来的注解
-    //annotationProcessor 'com.github.bumptech.glide:compiler:4.7.1'
     ////------改动-end---------
 
     //glide
-    api ('jp.wasabeef:glide-transformations:3.3.0'){
-//        exclude group:'com.github.bumptech.glide',module:'glide'
-    }
     api ("com.github.bumptech.glide:okhttp3-integration:4.7.1"){
 //        exclude group:'com.github.bumptech.glide',module:'glide'
     }
