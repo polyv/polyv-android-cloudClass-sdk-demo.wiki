@@ -7,7 +7,7 @@
 **注：开发者需设置 minSdkVersion>=17**
 
 具体步骤如下：  
-1. 打开commonui/build.gradule依赖文件，修改如下：
+1. 打开commonui/build.gradle依赖文件，修改如下：
 
 ```
 dependencies{
