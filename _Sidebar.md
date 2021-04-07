@@ -14,3 +14,4 @@
 * [[云课堂Androidx适配指南|云课堂Androidx适配指南]]
 * [[OkHttp4.x版本降级到3.x兼容方案|OkHttp4.x版本降级到3.x兼容方案]]
 * [[云课堂Glide 4.x 与 应用Glide 3.x 版本冲突解决方案|云课堂Glide 4.x 与 应用Glide 3.x 版本冲突解决方案]]
+* [[云课堂 android gif drawable 库版本过低导致安全漏洞的解决方案|云课堂 android gif drawable 库版本过低导致安全漏洞的解决方案]]
